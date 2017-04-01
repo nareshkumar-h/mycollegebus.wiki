@@ -19,4 +19,3 @@
 3) What are the boarding points, in which no students are waiting. So that driver can skip the boarding point.
 4) Highlight the bus routes, in which more students are travelling exceeding the bus seating capacity ( 44 seats).
 
-List the bus routes with capacity 
